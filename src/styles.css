@@ -505,3 +505,38 @@ button:disabled{cursor:wait;opacity:.7}
 @media(max-width:360px){
   .topbar{gap:10px}
 }
+
+/* Make application selections easy to see and tap. */
+.form-card .consent{
+  align-items:flex-start;
+  gap:14px;
+  padding:16px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--paper);
+  font-size:14px;
+  line-height:1.55;
+  cursor:pointer;
+}
+.form-card .consent input[type="checkbox"]{
+  width:28px;
+  height:28px;
+  min-width:28px;
+  flex:0 0 28px;
+  margin:2px 0 0;
+  accent-color:#4a1d2b;
+  cursor:pointer;
+}
+.form-card .choice-option input[type="radio"]{
+  width:24px;
+  height:24px;
+  min-width:24px;
+  flex:0 0 24px;
+  margin:1px 0 0;
+  accent-color:#4a1d2b;
+}
+.form-card .choice-option{align-items:center;min-height:48px}
+.form-card .consent:focus-within,.form-card .choice-option:focus-within{
+  outline:2px solid #9a6d37;
+  outline-offset:2px;
+}
