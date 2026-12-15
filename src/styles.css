@@ -46,8 +46,8 @@
 
 /* Westbridge palette and fast local header logo */
 :root{--ink:#4a1d2b;--muted:#756967;--cream:#f6f0e8;--paper:#fffdf9;--line:#e3d8ce;--mint:#eadfd4;--lime:#d2b878;--orange:#9a6d37;--shadow:0 24px 60px #4a1d2b18}
-.brand-mark{background-image:url('/brand/westbridge-properties-logo-complete.png') !important}
-.inverse .brand-mark{background-image:url('/brand/westbridge-properties-logo-complete.png') !important}
+.brand-mark{background-image:url('../brand/westbridge-properties-logo-complete.png') !important}
+.inverse .brand-mark{background-image:url('../brand/westbridge-properties-logo-complete.png') !important}
 .hero-logo-inline{display:none;background:transparent;padding:0;margin:0 auto 18px}.hero-logo-inline img{width:190px;max-width:70vw}
 @media(max-width:520px){.hero-logo-inline{display:grid}.hero-art{display:none}}
 
@@ -72,11 +72,11 @@
 @media(max-width:520px){.hero .eyebrow{font-size:12px}.hero h1{font-size:40px}}
 .contact-line{line-height:2.1}
 @media(max-width:800px){.hero-art{display:none}}
-.footer-top .brand-mark{display:block !important;width:170px;height:74px;background-image:url('/brand/westbridge-properties-logo-header.png') !important;background-repeat:no-repeat;background-position:center;background-size:contain}
+.footer-top .brand-mark{display:block !important;width:170px;height:74px;background-image:url('../brand/westbridge-properties-logo-header.png') !important;background-repeat:no-repeat;background-position:center;background-size:contain}
 
 /* Final polish: compact floating CTA, reliable header logo, transparent footer mark */
 .floating-apply{left:auto !important;right:24px;bottom:24px;width:auto;min-width:0;white-space:nowrap}
-.topbar .brand-mark{display:block !important;width:118px;height:52px;background-image:url('/brand/westbridge-properties-logo-complete.png') !important;background-repeat:no-repeat;background-position:center;background-size:contain}
+.topbar .brand-mark{display:block !important;width:118px;height:52px;background-image:url('../brand/westbridge-properties-logo-complete.png') !important;background-repeat:no-repeat;background-position:center;background-size:contain}
 .topbar .brand>span:last-child{display:none !important}
 .footer-top .brand-mark{width:185px;height:78px;background-image:url('https://westbproperty.com/westbridge-wordmark.svg') !important;background-color:transparent;background-repeat:no-repeat;background-position:center;background-size:contain}
 .hero{padding-top:92px;padding-bottom:110px}
@@ -127,7 +127,7 @@
 .hero-logo-inline{transform:translateY(-44px)}
 .hero-logo-inline{height:auto !important;min-height:0;width:100%;padding:0 !important;margin:0 auto 16px !important;background:transparent !important;transform:none !important;overflow:visible}
 .hero-logo-inline img{display:block;width:min(210px,58vw);height:auto;max-width:100%;margin:0 auto;background:transparent;mix-blend-mode:normal}
-.careers-lockup{display:flex;align-items:center;justify-content:center;gap:13px;color:#4a1d2b}.careers-emblem{display:block;width:70px;height:70px;border-radius:50%;background-image:url('/brand/westbridge-properties-logo-source.png');background-size:164px 164px;background-position:-47px -36px;background-repeat:no-repeat;mix-blend-mode:multiply}.careers-wordmark{display:flex;flex-direction:column;align-items:center;line-height:1}.careers-wordmark strong{font:700 29px/1 Georgia,serif;letter-spacing:.12em}.careers-wordmark small{display:flex;align-items:center;gap:9px;margin-top:10px;font:600 10px/1 'DM Mono',monospace;letter-spacing:.3em}.careers-wordmark small::before,.careers-wordmark small::after{content:'';width:25px;height:1px;background:#9a6d37}
+.careers-lockup{display:flex;align-items:center;justify-content:center;gap:13px;color:#4a1d2b}.careers-emblem{display:block;width:70px;height:70px;border-radius:50%;background-image:url('../brand/westbridge-properties-logo-source.png');background-size:164px 164px;background-position:-47px -36px;background-repeat:no-repeat;mix-blend-mode:multiply}.careers-wordmark{display:flex;flex-direction:column;align-items:center;line-height:1}.careers-wordmark strong{font:700 29px/1 Georgia,serif;letter-spacing:.12em}.careers-wordmark small{display:flex;align-items:center;gap:9px;margin-top:10px;font:600 10px/1 'DM Mono',monospace;letter-spacing:.3em}.careers-wordmark small::before,.careers-wordmark small::after{content:'';width:25px;height:1px;background:#9a6d37}
 @media(max-width:520px){.careers-emblem{width:58px;height:58px;background-size:136px 136px;background-position:-39px -30px}.careers-wordmark strong{font-size:23px}.careers-wordmark small{font-size:8px;letter-spacing:.24em}}
 .hero{padding-top:28px}
 .hero-logo-inline{margin-bottom:46px !important}
@@ -242,7 +242,7 @@ button,a,input,textarea,select{transition:color .2s ease,background-color .2s ea
 .faq-item p{margin:0;padding:0 58px 22px 22px;max-width:760px}
 footer{border-top:1px solid #dfd4ca;background:var(--cream);color:var(--ink);padding-top:0}
 .footer-top{padding-top:58px;padding-bottom:58px}
-.footer-top .brand-mark{width:188px;height:80px;background-image:url('/brand/westbridge-properties-logo-complete.png')!important;background-size:contain;background-position:center;background-color:transparent;mix-blend-mode:multiply}
+.footer-top .brand-mark{width:188px;height:80px;background-image:url('../brand/westbridge-properties-logo-complete.png')!important;background-size:contain;background-position:center;background-color:transparent;mix-blend-mode:multiply}
 .footer-top p{max-width:270px;margin-top:22px}
 .footer-links{gap:64px}
 .footer-bottom{margin-top:0;padding-top:20px;padding-bottom:22px}
@@ -291,7 +291,7 @@ footer{border-top:1px solid #dfd4ca;background:var(--cream);color:var(--ink);pad
 
 /* Match the baked-in logo background exactly so the footer mark has no visible rectangle. */
 footer,.footer-top,.footer-bottom{background:#f4f0e9}
-.footer-top .brand-mark{background-color:#f4f0e9!important;background-image:url('/brand/westbridge-properties-logo-complete.png')!important;background-blend-mode:normal;mix-blend-mode:normal}
+.footer-top .brand-mark{background-color:#f4f0e9!important;background-image:url('../brand/westbridge-properties-logo-complete.png')!important;background-blend-mode:normal;mix-blend-mode:normal}
 
 /* Refine section scale and give the navigation a cleaner, neutral surface. */
 .reference-section h2{font-size:clamp(36px,4.2vw,54px)!important;line-height:1.06;letter-spacing:-.055em}
@@ -340,7 +340,7 @@ footer,.footer-top,.footer-bottom{background:#f4f0e9}
 }
 
 /* Use the background-removed footer asset so no baked-in color can show around the mark. */
-.footer-top .brand-mark{width:130px;height:115px;background-image:url('/brand/westbridge-properties-logo-footer.png')!important;background-color:transparent!important;background-size:contain;background-repeat:no-repeat;background-position:center;mix-blend-mode:normal}
+.footer-top .brand-mark{width:130px;height:115px;background-image:url('../brand/westbridge-properties-logo-footer.png')!important;background-color:transparent!important;background-size:contain;background-repeat:no-repeat;background-position:center;mix-blend-mode:normal}
 .footer-links{display:grid;grid-template-columns:repeat(2,minmax(150px,1fr));gap:12px;top:48px;right:32px;max-width:430px}
 .footer-info-card{display:flex!important;flex-direction:column;gap:7px!important;min-width:0!important;padding:16px 17px;border:1px solid #dfd2c6;border-radius:14px;background:rgba(255,253,249,.72);text-align:left}
 .footer-info-card small{margin:0!important;color:#9a6d37!important}

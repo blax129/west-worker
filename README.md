@@ -11,6 +11,10 @@ npm run dev
 
 Build and test with `npm run build` and `npm test`.
 
+## GitHub Pages deployment
+
+The repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`. In the repository settings, open **Pages**, choose **GitHub Actions** as the source, and push to `main`. The site will deploy at `https://blax129.github.io/west-worker/`.
+
 ## Integrations to configure later
 
 Copy `.env.example` to `.env.local`. The Formspree endpoint is configured through `VITE_FORMSPREE_ENDPOINT`; the application submits JSON, keeps the draft until a successful response, and disables repeat submissions while a request is in flight. EmailJS remains unconfigured until its values are provided.
