@@ -27,4 +27,4 @@ Required future values:
 
 ## Verification notes
 
-No reference careers project was present in the supplied workspace. The official Westbridge website could not be reached from the build environment, so contact details, official logo, social accounts, colors, fonts, photography, privacy contact, and company-specific metadata remain explicitly marked as placeholders. The visual system is isolated in `src/styles.css` for easy replacement once verified brand assets are available.
+No reference careers project was present in the supplied workspace. The official Westbridge website could not be reached from the build environment, so contact details, official logo, social accounts, colors, fonts, photography, and company-specific metadata remain explicitly marked as placeholders. The visual system is isolated in `src/styles.css` for easy replacement once verified brand assets are available.
