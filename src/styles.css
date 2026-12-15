@@ -473,3 +473,35 @@ button:disabled{cursor:wait;opacity:.7}
   .contact-card a{min-height:32px;display:flex;align-items:center}
   .form-card textarea{resize:vertical}
 }
+
+/* Circular brand mark beside the navigation toggle */
+.topbar{
+  justify-content:flex-end;
+  align-items:center;
+  gap:12px;
+}
+.topbar>.brand{
+  display:inline-flex!important;
+  flex:none;
+  align-items:center;
+  justify-content:center;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+}
+.topbar>.brand .brand-mark{
+  display:block!important;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background-image:url('/brand/westbridge-properties-logo-source.png')!important;
+  background-size:94px 94px;
+  background-position:-27px -21px;
+  background-repeat:no-repeat;
+  background-color:transparent;
+  mix-blend-mode:multiply;
+}
+.topbar>.brand>span:last-child{display:none!important}
+@media(max-width:360px){
+  .topbar{gap:10px}
+}
